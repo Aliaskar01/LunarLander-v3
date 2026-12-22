@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "required_files_checked": 24,
+  "runs": [
+    {
+      "training_seed": 11,
+      "training_episodes": 1500,
+      "test_episodes": 100,
+      "checkpoint_episode": 700
+    },
+    {
+      "training_seed": 22,
+      "training_episodes": 1500,
+      "test_episodes": 100,
+      "checkpoint_episode": 1200
+    },
+    {
+      "training_seed": 33,
+      "training_episodes": 1500,
+      "test_episodes": 100,
+      "checkpoint_episode": 500
+    }
+  ],
+  "checks": [
+    "source hashes",
+    "1500 episodes per seed",
+    "disjoint protocol",
+    "validation checkpoint selection",
+    "saved model metadata",
+    "held-out seed lists",
+    "independent aggregate calculation",
+    "required artifacts"
+  ],
+  "rerun_first_three_test_episodes_per_model": true
+}

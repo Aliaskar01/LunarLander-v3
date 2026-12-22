@@ -1,0 +1,37 @@
+{
+  "training_seeds": [
+    11,
+    22,
+    33
+  ],
+  "independent_training_runs": 3,
+  "test_episodes_per_model": 100,
+  "mean_return_across_runs": 246.06072406358086,
+  "std_of_run_mean_returns": 35.66369114151398,
+  "mean_return_ge_200_percent": 85.66666666666667,
+  "std_return_ge_200_percent": 21.385353243127255,
+  "baselines": [
+    {
+      "method": "heuristic",
+      "training_seed": "not_applicable",
+      "episodes": 100,
+      "mean_return": 237.36686773153633,
+      "std_return_across_episodes": 110.95217969945276,
+      "return_ge_200_percent": 89.0,
+      "mean_length": 266.73,
+      "settled_percent": 91.0,
+      "crash_percent": 1.0
+    },
+    {
+      "method": "random",
+      "training_seed": "not_applicable",
+      "episodes": 100,
+      "mean_return": -177.83366117241792,
+      "std_return_across_episodes": 110.2109183408261,
+      "return_ge_200_percent": 0.0,
+      "mean_length": 91.78,
+      "settled_percent": 0.0,
+      "crash_percent": 91.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "training_seed": 33,
+  "best_episode": 500,
+  "best_validation_mean": 229.57229013528746,
+  "environment_steps": 420352,
+  "optimization_steps": 420289,
+  "elapsed_seconds": 1662.4313979998697,
+  "last100_training_mean": 210.12955667450217
+}

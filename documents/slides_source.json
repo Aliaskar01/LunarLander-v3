@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Deep Q Learning for LunarLander v3",
+    "body": [
+      "Yeszhanov Aliaskar and Altair Zhambl",
+      "RL26 Endterm and Final",
+      "Three independent runs and two baselines"
+    ],
+    "notes": "Introduce both authors. State the research question and the scope of the experiment."
+  },
+  {
+    "title": "The control problem",
+    "body": [
+      "Eight observations describe position, velocity, angle and leg contact.",
+      "Four actions switch the engines.",
+      "Engine decisions affect later landing outcomes, which makes sequential reward-based learning appropriate."
+    ],
+    "notes": "Explain why a labelled correct action is not required. Describe the simulator as the source of transitions. Reference: https://gymnasium.farama.org/environments/box2d/lunar_lander/"
+  },
+  {
+    "title": "Rewards and episode endings",
+    "body": [
+      "Reward encourages progress toward a stable landing and penalizes engine use.",
+      "Crashes and exits terminate the episode. A settled body also terminates it.",
+      "A 1000-step time limit truncates the rollout. DQN still bootstraps at this limit."
+    ],
+    "notes": "Describe shaping, the terminal reward override and the distinction between terminated and truncated. References: https://gymnasium.farama.org/tutorials/gymnasium_basics/handling_time_limits/ and https://github.com/Farama-Foundation/Gymnasium/blob/v1.3.0/gymnasium/envs/box2d/lunar_lander.py"
+  },
+  {
+    "title": "The DQN update",
+    "body": [
+      "Network: 8 inputs, two 128-unit ReLU layers, 4 action values.",
+      "Uniform replay buffer with 100000 transitions and batches of 64.",
+      "Target: r + 0.99 (1 - terminated) max Q_target(s_next, a).",
+      "Adam with Huber loss. Target weights copied every 1000 updates."
+    ],
+    "notes": "Explain off-policy learning, epsilon-greedy exploration and why the target network is separate. Reference: https://doi.org/10.1038/nature14236"
+  },
+  {
+    "title": "Independent experiments",
+    "body": [
+      "Training seeds 11, 22 and 33. Each run starts from new weights.",
+      "1500 training episodes per run. Same hyperparameters.",
+      "20 validation scenarios select a checkpoint every 100 episodes.",
+      "100 separate test scenarios evaluate each policy."
+    ],
+    "notes": "Emphasize that changing evaluation seeds for one model is not independent training. Show disjoint seed ranges if asked."
+  },
+  {
+    "title": "Baseline comparison",
+    "body": [
+      "Heuristic: fixed feedback rules based on position and velocity. No learning.",
+      "Random: uniformly choose among four actions.",
+      "Both use the same observations, test seeds and 1000-step limit as DQN."
+    ],
+    "notes": "The heuristic contains domain knowledge and is therefore a meaningful comparator. It is imported from Gymnasium, not claimed as original work. Reference: https://github.com/Farama-Foundation/Gymnasium/blob/v1.3.0/gymnasium/envs/box2d/lunar_lander.py"
+  },
+  {
+    "title": "Learning across three seeds",
+    "image": "learning_curves.png",
+    "body": [
+      "Rolling 100-episode means. Shading shows one SD across runs."
+    ],
+    "notes": "Describe the actual shape of the curves. Training includes exploration and is distinct from final test performance. Final rolling-100 training means: seed 11: 197.44, seed 22: 171.65, seed 33: 210.13. Validation-selected episodes: seed 11: 700, seed 22: 1200, seed 33: 500."
+  },
+  {
+    "title": "Held-out test results",
+    "image": "test_comparison.png",
+    "body": [
+      "DQN mean across runs: 246.06 +/- 35.66.",
+      "The SD above is across three run means, not across 300 episodes."
+    ],
+    "notes": "Each bar uses 100 common test seeds. Explain whether DQN beat the heuristic and avoid claiming statistical significance. Measured DQN aggregate: 246.06 +/- 35.66. Heuristic: 237.37. Random: -177.83."
+  },
+  {
+    "title": "Variability and limitations",
+    "image": "test_distributions.png",
+    "body": [
+      "Three training seeds. Default physics only.",
+      "A 20-scenario validation set may influence checkpoint selection."
+    ],
+    "notes": "Explain within-policy episode variability versus between-run variability. Suggest more seeds, a larger validation set and wind stress tests. Secondary final-checkpoint result: 108.16 +/- 67.62. Compare with the validation-selected policies; this diagnostic did not change checkpoint selection."
+  },
+  {
+    "title": "Live demonstration",
+    "body": [
+      "Run: python demo.py --episodes 3",
+      "The default model is from training seed 11.",
+      "Demo seeds are separate from all experimental sets.",
+      "Backup recording: demo/backup_demo.mp4"
+    ],
+    "notes": "Open the live window and describe engines, observation and reward. If the window fails, play the MP4. Do not present this short demonstration as statistical evidence."
+  },
+  {
+    "title": "Contributions and next steps",
+    "body": [
+      "Yeszhanov Aliaskar and Altair Zhambl",
+      "Both authors contributed equally to all project development parts.",
+      "Next experiments: five seeds, physics stress tests and Double DQN.",
+      "Code, weights, raw results and rerun commands accompany the report."
+    ],
+    "notes": "Both authors must answer individual questions. Explain which files reproduce the results and distinguish implemented work from proposed improvements."
+  }
+]

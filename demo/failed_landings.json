@@ -1,0 +1,65 @@
+{
+  "selection": "Three crash rows from saved test CSV files, selected after evaluation for illustration only. No checkpoint changes or retraining.",
+  "fps": 50,
+  "resolution": [
+    1280,
+    720
+  ],
+  "frame_count": 1115,
+  "duration_seconds": 22.3,
+  "playback": "real-time; 2-second terminal holds",
+  "audio": "none",
+  "episodes": [
+    {
+      "training_seed": 22,
+      "checkpoint_episode": 1200,
+      "model": "runs/seed_22/best_model.pth",
+      "reference_csv": "runs/seed_22/test_episodes.csv",
+      "start_seconds": 2.0,
+      "terminal_hold_seconds": 4.28,
+      "end_seconds": 6.28,
+      "matches_saved_evaluation": true,
+      "environment_seed": 9000015,
+      "return": 46.5517560120922,
+      "length": 113,
+      "return_ge_200": 0,
+      "outcome": "crash",
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "training_seed": 33,
+      "checkpoint_episode": 500,
+      "model": "runs/seed_33/best_model.pth",
+      "reference_csv": "runs/seed_33/test_episodes.csv",
+      "start_seconds": 6.28,
+      "terminal_hold_seconds": 9.56,
+      "end_seconds": 11.56,
+      "matches_saved_evaluation": true,
+      "environment_seed": 9000014,
+      "return": -0.7420494090258813,
+      "length": 163,
+      "return_ge_200": 0,
+      "outcome": "crash",
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "training_seed": 33,
+      "checkpoint_episode": 500,
+      "model": "runs/seed_33/best_model.pth",
+      "reference_csv": "runs/seed_33/test_episodes.csv",
+      "start_seconds": 11.56,
+      "terminal_hold_seconds": 17.3,
+      "end_seconds": 19.3,
+      "matches_saved_evaluation": true,
+      "environment_seed": 9000025,
+      "return": 7.1969142304403135,
+      "length": 286,
+      "return_ge_200": 0,
+      "outcome": "crash",
+      "terminated": true,
+      "truncated": false
+    }
+  ]
+}

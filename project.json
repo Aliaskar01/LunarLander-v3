@@ -1,0 +1,9 @@
+{
+  "title": "Deep Q Learning for LunarLander v3",
+  "course": "RL26",
+  "authors": ["Yeszhanov Aliaskar", "Altair Zhambl"],
+  "contribution": "Both authors contributed equally to all parts of the project development: problem formulation, DQN implementation, experimental design, baseline comparison, analysis, documentation and presentation preparation.",
+  "language": "English",
+  "submission_deadline": "2026-12-11 23:59",
+  "experiment": "Three independent DQN training runs, 1500 episodes each, selected using validation performance and evaluated on 100 held-out episodes per model."
+}

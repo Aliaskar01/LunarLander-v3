@@ -1,0 +1,19 @@
+{
+  "video_frames_decoded": 1102,
+  "expected_frames": 1102,
+  "fps": 50.0,
+  "duration_seconds": 22.04,
+  "dimensions": [
+    600,
+    448
+  ],
+  "live_demo_completed": true,
+  "live_demo_seed": 10000000,
+  "live_demo_return": 227.41397759489504,
+  "report_pages": 6,
+  "presentation_slides": 11,
+  "all_report_pages_visually_reviewed": true,
+  "all_slides_visually_reviewed": true,
+  "video_gameplay_and_end_card_visually_reviewed": true,
+  "python_sources_syntax_check": "passed"
+}

@@ -1,0 +1,18 @@
+{
+  "unit_tests_passed": 5,
+  "unit_test_names": [
+    "terminal_mask_preserves_nonterminal_bootstrap",
+    "buffer_copies_input_and_wraps",
+    "checkpoint_round_trip",
+    "seed_splits_do_not_overlap",
+    "baseline_evaluation_is_repeatable"
+  ],
+  "repeat_training_check": {
+    "seed": 1,
+    "episodes": 2,
+    "identical_training_rewards": true,
+    "identical_losses": true,
+    "identical_selected_network_tensors": true
+  },
+  "scope": "Short determinism check, not an extra main-experiment seed."
+}

@@ -1,0 +1,34 @@
+{
+  "model": "runs\\seed_11\\best_model.pth",
+  "selection": "explicit model argument and consecutive demo seeds; shipped backup uses preselected training seed 11",
+  "fps": 50,
+  "episodes": [
+    {
+      "environment_seed": 10000000,
+      "return": 227.41397759489504,
+      "length": 278,
+      "return_ge_200": 1,
+      "outcome": "settled",
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "environment_seed": 10000001,
+      "return": 237.7928817741976,
+      "length": 360,
+      "return_ge_200": 1,
+      "outcome": "settled",
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "environment_seed": 10000002,
+      "return": 278.74669176298227,
+      "length": 211,
+      "return_ge_200": 1,
+      "outcome": "settled",
+      "terminated": true,
+      "truncated": false
+    }
+  ]
+}

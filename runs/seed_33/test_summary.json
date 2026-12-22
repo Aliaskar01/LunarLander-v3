@@ -1,0 +1,11 @@
+{
+  "method": "DQN",
+  "training_seed": 33,
+  "episodes": 100,
+  "mean_return": 205.8741045841676,
+  "std_return_across_episodes": 70.14813811413549,
+  "return_ge_200_percent": 61.0,
+  "mean_length": 502.42,
+  "settled_percent": 63.0,
+  "crash_percent": 6.0
+}
