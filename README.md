@@ -1,7 +1,7 @@
 # Deep Q Learning for LunarLander v3
 
 **RL26 Endterm Project and Final Presentation**  
-**Authors:** Yeszhanov Aliaskar and Altair Zhambl  
+**Authors:** Yeszhanov Aliaskar and Altair Zhambyl  
 **Contributions:** Both of us participated equally in every part of development. See `CONTRIBUTIONS.md`.
 
 This package implements vanilla DQN in PyTorch, trains three independent agents, and compares their selected policies with Gymnasium's heuristic controller and a uniform random policy. Actual measurements, model weights, a report, slides and a backup video are included. The report reads its numbers from the saved experiment files.
